@@ -1,0 +1,373 @@
+description,category
+"Login button does not respond when clicked on mobile devices",UI/UX
+"Application crashes when user submits empty form",Functional
+"Page load time exceeds 10 seconds with large datasets",Performance
+"SQL injection vulnerability in search functionality",Security
+"Navigation menu overlaps with content on small screens",UI/UX
+"User registration fails when special characters are used in password",Functional
+"Memory leak detected during long-running sessions",Performance
+"Cross-site scripting (XSS) vulnerability in comment section",Security
+"Dashboard charts not displaying data correctly",Functional
+"Website not responsive on tablet devices",UI/UX
+"Server response time is very slow during peak hours",Performance
+"Unauthorized users can access admin panel via URL manipulation",Security
+"Submit button color does not match design specifications",UI/UX
+"Email verification link expires before user can click it",Functional
+"Database queries taking too long to execute",Performance
+"Weak password policy allows simple passwords like 123456",Security
+"Font size too small to read on mobile devices",UI/UX
+"Payment gateway integration returning incorrect transaction status",Functional
+"API endpoints responding slowly under high traffic",Performance
+"Session tokens not expiring after logout",Security
+"Search functionality returns no results for valid queries",Functional
+"Images not loading on certain browser versions",UI/UX
+"CPU usage spikes to 100% when generating reports",Performance
+"Sensitive data exposed in browser console logs",Security
+"Dropdown menu items are not aligned properly",UI/UX
+"User cannot delete their account from settings",Functional
+"Application freezes when uploading large files",Performance
+"Authentication tokens stored in local storage without encryption",Security
+"Modal dialog box does not close when clicking outside",UI/UX
+"Date picker widget shows incorrect dates",Functional
+"Infinite scroll causes browser to hang",Performance
+"CORS policy not configured correctly exposing API",Security
+"Tooltip text is cut off on hover",UI/UX
+"Form validation errors not displayed to user",Functional
+"Slow rendering of complex data tables",Performance
+"API keys visible in network requests",Security
+"Button hover effects not working consistently",UI/UX
+"File upload fails for PDF documents",Functional
+"Memory usage increases continuously during usage",Performance
+"Missing HTTPS enforcement on login page",Security
+"Incorrect spacing between form elements",UI/UX
+"User session expires too quickly",Functional
+"Lag when scrolling through long lists",Performance
+"Directory traversal vulnerability in file download",Security
+"Icon alignment issues in navigation bar",UI/UX
+"Two-factor authentication code not being sent",Functional
+"Database connection pool exhausted under load",Performance
+"User input not sanitized before database queries",Security
+"Color contrast fails accessibility standards",UI/UX
+"Shopping cart total calculation incorrect with discounts",Functional
+"Website becomes unresponsive after multiple operations",Performance
+"JWT tokens not validated on server side",Security
+"Broken layout on Internet Explorer 11",UI/UX
+"Notification system sends duplicate notifications",Functional
+"High latency when fetching data from external APIs",Performance
+"Sensitive information leaked in error messages",Security
+"Profile picture not displaying in correct aspect ratio",UI/UX
+"Reset password link not working",Functional
+"Excessive DOM manipulation causing performance issues",Performance
+"Missing rate limiting on API endpoints",Security
+"Pagination controls not visible on certain screen sizes",UI/UX
+"Search results showing deleted items",Functional
+"Animation causing significant frame drops",Performance
+"Credentials transmitted over unencrypted connection",Security
+"Text overflow in table cells",UI/UX
+"Unable to edit saved records",Functional
+"Slow loading of images and assets",Performance
+"Insufficient authorization checks on sensitive operations",Security
+"Modal window too wide for mobile screens",UI/UX
+"Integration with third-party service failing intermittently",Functional
+"Memory not being released after closing modal dialogs",Performance
+"Default admin credentials not changed in production",Security
+"Inconsistent font families across pages",UI/UX
+"Bulk operations failing with large datasets",Functional
+"N+1 query problem causing slow page loads",Performance
+"Missing input validation allows malicious code injection",Security
+"Header navigation breaks on small screens",UI/UX
+"Scheduled tasks not executing at specified times",Functional
+"Inefficient algorithm causing timeout errors",Performance
+"Hardcoded credentials found in source code",Security
+"Button text truncated on mobile view",UI/UX
+"User preferences not saving correctly",Functional
+"Redundant API calls slowing down application",Performance
+"Weak encryption algorithm used for sensitive data",Security
+"Misaligned elements in footer section",UI/UX
+"Webhook endpoints not processing payloads",Functional
+"Large payload sizes causing network delays",Performance
+"SQL injection in login form",Security
+"Placeholder text not visible in dark mode",UI/UX
+"Multi-step form loses data between steps",Functional
+"Unnecessary re-renders in React components",Performance
+"Session fixation vulnerability present",Security
+"Images pixelated on high-resolution displays",UI/UX
+"File download feature not working in Safari",Functional
+"Long synchronous operations blocking UI thread",Performance
+"Missing Content Security Policy headers",Security
+"Dropdown menu extends beyond viewport",UI/UX
+"Automated email notifications not being delivered",Functional
+"Inefficient use of indexes in database",Performance
+"Cleartext credentials stored in configuration files",Security
+"Text color unreadable against background",UI/UX
+"User cannot recover account after email change",Functional
+"Slow JSON parsing for large responses",Performance
+"OAuth flow vulnerable to CSRF attacks",Security
+"Navigation menu not accessible via keyboard",UI/UX
+"Data import functionality corrupts special characters",Functional
+"Background jobs consuming excessive resources",Performance
+"Outdated dependencies with known vulnerabilities",Security
+"Submit button disabled state not visually clear",UI/UX
+"Concurrent requests causing data inconsistency",Functional
+"Blocking I/O operations causing delays",Performance
+"Missing HTTP security headers",Security
+"Form labels not associated with input fields",UI/UX
+"Archive feature permanently deletes data instead",Functional
+"Inefficient string concatenation in loops",Performance
+"User enumeration possible via error messages",Security
+"Icons not scaling properly on different devices",UI/UX
+"Sort functionality not working on data tables",Functional
+"Expensive computations not cached properly",Performance
+"Weak session management implementation",Security
+"Touch targets too small for mobile users",UI/UX
+"Filter options returning incorrect results",Functional
+"Redundant database queries for same data",Performance
+"Path traversal in file upload endpoint",Security
+"Loading spinner not centered on page",UI/UX
+"User cannot update profile information",Functional
+"Lazy loading not implemented for images",Performance
+"Inadequate protection against brute force attacks",Security
+"Button states not clearly differentiated",UI/UX
+"Integration tests failing due to timing issues",Functional
+"Large bundle size causing slow initial load",Performance
+"Missing encryption for data at rest",Security
+"Menu items overlapping when expanded",UI/UX
+"Batch processing jobs failing silently",Functional
+"Synchronous file I/O blocking event loop",Performance
+"Improper certificate validation in HTTPS",Security
+"Card shadows too prominent affecting readability",UI/UX
+"User roles not enforced correctly",Functional
+"Memory leaks in WebSocket connections",Performance
+"Insufficient logging of security events",Security
+"Tooltip positioning incorrect on mobile",UI/UX
+"Data validation rules inconsistent across forms",Functional
+"Rendering bottleneck with virtual DOM",Performance
+"Insecure deserialization vulnerability",Security
+"Inconsistent padding in UI components",UI/UX
+"Referral program not tracking conversions",Functional
+"Heavy JavaScript execution blocking rendering",Performance
+"Missing anti-automation measures on forms",Security
+"Focus indicators not visible for keyboard navigation",UI/UX
+"Subscription renewal not processing correctly",Functional
+"Unnecessary full page reloads on interactions",Performance
+"XML External Entity (XXE) injection vulnerability",Security
+"Grid layout breaking on medium-sized screens",UI/UX
+"Webhook retry logic not implemented",Functional
+"Large images not optimized for web",Performance
+"Server-side request forgery (SSRF) vulnerability",Security
+"Animation timing too fast for accessibility",UI/UX
+"Duplicate entries created in database",Functional
+"Excessive reflows and repaints during scroll",Performance
+"Insecure direct object references in URLs",Security
+"Color scheme not suitable for color-blind users",UI/UX
+"Legacy API endpoints causing integration issues",Functional
+"Webpack bundle not code-split efficiently",Performance
+"Missing security headers in HTTP responses",Security
+"Hover state not intuitive for clickable elements",UI/UX
+"Data synchronization failing between services",Functional
+"Expensive regular expressions causing delays",Performance
+"Privilege escalation through parameter tampering",Security
+"Responsive breakpoints not optimized",UI/UX
+"Third-party library integration breaking functionality",Functional
+"Unoptimized images causing slow page load",Performance
+"Hardcoded secrets in environment variables",Security
+"Modal close button not easily discoverable",UI/UX
+"Error handling not graceful for edge cases",Functional
+"Database indexes missing on frequently queried columns",Performance
+"Clickjacking vulnerability on sensitive pages",Security
+"Loading states not communicated to users",UI/UX
+"User onboarding flow skipping important steps",Functional
+"Multiple sequential API calls instead of batch request",Performance
+"Reflected XSS in URL parameters",Security
+"Breadcrumb navigation not showing current location",UI/UX
+"Scheduled reports not generating correctly",Functional
+"GraphQL query depth not limited causing DoS",Performance
+"Credentials exposed in Git repository history",Security
+"Sidebar collapsing unexpectedly on certain actions",UI/UX
+"OAuth callback not handling errors properly",Functional
+"Expensive calculations not moved to background jobs",Performance
+"Inadequate data sanitization before rendering",Security
+"Tabs not distinguishable when selected",UI/UX
+"Automated backup process failing without notification",Functional
+"Real-time updates causing excessive websocket messages",Performance
+"JSON Web Token (JWT) algorithm confusion vulnerability",Security
+"Link underlines inconsistent across interface",UI/UX
+"User unable to cancel subscription",Functional
+"Polling interval too short causing server strain",Performance
+"Sensitive files accessible without authentication",Security
+"Error messages not user-friendly",UI/UX
+"Invoice generation including incorrect line items",Functional
+"Large DOM size impacting rendering performance",Performance
+"Cross-origin resource sharing misconfigured",Security
+"Checkbox and radio button not aligned with labels",UI/UX
+"Integration with analytics not tracking events",Functional
+"Event listeners not being cleaned up properly",Performance
+"Server fingerprinting leaking technology stack",Security
+"Buttons disabled without loading indicator",UI/UX
+"User feedback form not submitting responses",Functional
+"Excessive use of global variables impacting performance",Performance
+"Command injection vulnerability in system calls",Security
+"Brand colors not consistently applied",UI/UX
+"File versioning not maintaining history correctly",Functional
+"Background tasks starving main application resources",Performance
+"Race condition allowing unauthorized access",Security
+"Icon set not matching across different sections",UI/UX
+"Search indexing not updating after content changes",Functional
+"Excessive recomputation in expensive operations",Performance
+"Timing attack vulnerability in authentication",Security
+"Button groups not responsive on mobile",UI/UX
+"Scheduled maintenance mode not activating",Functional
+"Memory consumption growing unbounded",Performance
+"Insecure random number generation for tokens",Security
+"Menu animation stuttering on mobile devices",UI/UX
+"User activity logs not recording all events",Functional
+"Render-blocking resources delaying page interactive time",Performance
+"Missing subresource integrity on external scripts",Security
+"Text truncation inconsistent across components",UI/UX
+"Automated testing suite producing false positives",Functional
+"Service worker caching strategy too aggressive",Performance
+"Reflected file download vulnerability",Security
+"Pagination controls not indicating current page",UI/UX
+"Multi-tenancy isolation not properly implemented",Functional
+"Database connection not being pooled efficiently",Performance
+"Missing DNSSEC validation",Security
+"Hover tooltips obscuring important content",UI/UX
+"Duplicate prevention not working on form submission",Functional
+"Circular dependencies causing initialization delays",Performance
+"OAuth redirect URI validation insufficient",Security
+"Skeleton loaders not matching final content layout",UI/UX
+"Referral tracking broken for some campaigns",Functional
+"Unnecessary data fetching on every render",Performance
+"Sensitive operations lacking re-authentication",Security
+"Focus trap not working in modal dialogs",UI/UX
+"Webhook signature verification not implemented",Functional
+"Bundle size increased significantly after update",Performance
+"Missing HSTS header on HTTPS site",Security
+"Navbar brand logo not clickable",UI/UX
+"Automated reminders sent at incorrect times",Functional
+"Expensive operations not debounced or throttled",Performance
+"Buffer overflow in file processing",Security
+"Status badge colors not semantically meaningful",UI/UX
+"User preferences reset after system update",Functional
+"Critical rendering path not optimized",Performance
+"NoSQL injection vulnerability in queries",Security
+"Alt text missing on images",UI/UX
+"Cascading deletes removing unrelated records",Functional
+"Synchronous network requests blocking UI",Performance
+"Improper access control on administrative functions",Security
+"Card component heights inconsistent in grid",UI/UX
+"Idempotency not enforced on payment processing",Functional
+"Memory thrashing during high concurrency",Performance
+"HTTP parameter pollution vulnerability",Security
+"Text fields lacking clear visual focus state",UI/UX
+"Scheduled job queue backing up indefinitely",Functional
+"Unnecessary animations on low-powered devices",Performance
+"Server misconfiguration exposing sensitive endpoints",Security
+"Disabled form fields not visually distinct",UI/UX
+"User cannot re-send verification email",Functional
+"Blocking main thread with heavy computations",Performance
+"Default CORS policy too permissive",Security
+"Empty states not providing helpful guidance",UI/UX
+"File processing not handling edge cases",Functional
+"Excessive garbage collection pauses",Performance
+"Improper neutralization of special elements in OS commands",Security
+"Stepper component not showing progress clearly",UI/UX
+"Duplicate notification messages being created",Functional
+"Worker threads not being utilized for parallel tasks",Performance
+"Missing origin validation on postMessage",Security
+"Tab order not logical for keyboard users",UI/UX
+"Invoice PDF generation timing out",Functional
+"Render performance degrading with component depth",Performance
+"Format string vulnerability in logging",Security
+"Contrast ratio insufficient for small text",UI/UX
+"User unable to export their data",Functional
+"Inefficient reconciliation in virtual DOM",Performance
+"Certificate pinning not implemented",Security
+"Accordion panels not animating smoothly",UI/UX
+"Automated cleanup tasks not running as scheduled",Functional
+"Large state objects causing re-render storms",Performance
+"Subdomain takeover vulnerability present",Security
+"Badges overlapping with content",UI/UX
+"Integration with CRM not syncing contacts",Functional
+"Event delegation not used for dynamic content",Performance
+"TLS/SSL configuration using weak ciphers",Security
+"Popover positioning incorrect near viewport edges",UI/UX
+"User session not persisting across browser restarts",Functional
+"Code splitting not effective for large applications",Performance
+"GraphQL introspection enabled in production",Security
+"Skeleton screens flashing too quickly",UI/UX
+"Two-way data binding causing unexpected updates",Functional
+"Asset preloading strategy not optimized",Performance
+"DNS rebinding vulnerability in application",Security
+"Date format inconsistent across interface",UI/UX
+"Conflict resolution failing in distributed system",Functional
+"Tree shaking not removing unused code",Performance
+"HTTP host header injection vulnerability",Security
+"Loading bar not accurately representing progress",UI/UX
+"Automated report scheduling not respecting timezone",Functional
+"Long tasks blocking input responsiveness",Performance
+"Open redirect vulnerability in login flow",Security
+"Card sorting not intuitive in dashboard",UI/UX
+"User unable to change email address",Functional
+"Render pipeline not utilizing GPU acceleration",Performance
+"Weak TLS cipher suites accepted",Security
+"Fieldset legends not properly styled",UI/UX
+"File upload not handling concurrent uploads",Functional
+"JavaScript bundle not minified properly",Performance
+"Insufficient transport layer protection",Security
+"Chip components not removable on mobile",UI/UX
+"Promo code validation logic incorrect",Functional
+"Unoptimized critical CSS delivery",Performance
+"Missing checks for prototype pollution",Security
+"Banner notifications not dismissible",UI/UX
+"Subscription tier limits not enforced",Functional
+"Unnecessary dependency on heavy libraries",Performance
+"Debug endpoints exposed in production",Security
+"Progress indicators not accessible to screen readers",UI/UX
+"Email templates rendering incorrectly in Outlook",Functional
+"Unnecessary state updates causing performance issues",Performance
+"API versioning not properly secured",Security
+"Divider lines too prominent creating visual noise",UI/UX
+"Integration with payment processor failing for refunds",Functional
+"Service worker update strategy causing stale content",Performance
+"Hardcoded encryption keys in codebase",Security
+"Carousel controls not visible on mobile",UI/UX
+"User unable to filter search results",Functional
+"Excessive prop drilling impacting performance",Performance
+"Server misconfiguration allowing HTTP methods",Security
+"Tag input not allowing deletion on mobile",UI/UX
+"Referral bonus not being credited correctly",Functional
+"Code not properly tree-shaken in production build",Performance
+"Unvalidated redirects and forwards",Security
+"Horizontal scrolling on mobile viewport",UI/UX
+"User segmentation not applying to campaigns",Functional
+"Initial bundle too large affecting load time",Performance
+"Sensitive data in URL query parameters",Security
+"Drawer component not sliding smoothly",UI/UX
+"Automated invoice generation including wrong currency",Functional
+"Layout thrashing during animations",Performance
+"Default credentials shipped with application",Security
+"Transitions causing motion sickness for sensitive users",UI/UX
+"User cannot unsubscribe from notification categories",Functional
+"Unnecessary React context providers impacting render",Performance
+"Improper restriction of XML external entity reference",Security
+"Focus management broken in single-page application",UI/UX
+"Legacy data migration not completing successfully",Functional
+"Virtual scrolling not implemented for large lists",Performance
+"Security misconfiguration in cloud storage",Security
+"Spinner size inconsistent across pages",UI/UX
+"Affiliate tracking cookies not being set",Functional
+"Main thread blocked by third-party scripts",Performance
+"Unprotected API documentation exposed",Security
+"Menu z-index causing overlap issues",UI/UX
+"Team collaboration features not syncing in real-time",Functional
+"Over-fetching data from GraphQL queries",Performance
+"Sensitive operations performed over GET requests",Security
+"Empty search results not providing suggestions",UI/UX
+"User referrals not attributing correctly",Functional
+"JavaScript execution time excessive on mobile",Performance
+"Path manipulation vulnerability in routing",Security
+"Gradient transitions not smooth across components",UI/UX
+"Automated testing coverage too low for critical paths",Functional
+"Lazy loading strategy not effective",Performance
+"Content injection vulnerability in template engine",Security

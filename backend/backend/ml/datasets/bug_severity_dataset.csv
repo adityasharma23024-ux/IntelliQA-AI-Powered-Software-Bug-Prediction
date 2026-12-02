@@ -1,0 +1,458 @@
+description,severity
+"Complete application crash on startup",Critical
+"Data corruption in user database",Critical
+"Payment processing fails for all transactions",Critical
+"Security breach exposing user passwords",Critical
+"Cannot login to application",Critical
+"Application becomes unresponsive after 5 minutes",High
+"Major feature not working in production",High
+"Data loss when saving large files",High
+"SQL injection vulnerability discovered",High
+"Memory leak causing server crashes",High
+"Search functionality returns incorrect results",Medium
+"UI elements misaligned on mobile",Medium
+"Slow loading time for dashboard page",Medium
+"Email notifications delayed by several hours",Medium
+"Minor calculation error in reports",Medium
+"Tooltip text has grammatical error",Low
+"Button color slightly off from design",Low
+"Console warning message appearing",Low
+"Unused code in legacy module",Low
+"Documentation needs updating",Low
+"Complete system outage affecting all users",Critical
+"Database connection lost cannot reconnect",Critical
+"User authentication bypassed",Critical
+"Complete data loss on specific operation",Critical
+"Production server down",Critical
+"Core feature failing for majority of users",High
+"Serious performance degradation",High
+"Cannot access admin panel",High
+"File upload failing for important documents",High
+"Critical API endpoint returning errors",High
+"Form validation not working properly",Medium
+"Images not loading on some pages",Medium
+"Minor performance issue during peak hours",Medium
+"Text overflow in certain screen sizes",Medium
+"Date format inconsistency",Medium
+"Typo in success message",Low
+"Hover effect not working on one button",Low
+"Log file growing too large",Low
+"Code formatting inconsistency",Low
+"Missing semicolon in JavaScript",Low
+"Cannot access application at all",Critical
+"Complete loss of user data",Critical
+"Security vulnerability with active exploitation",Critical
+"Payment gateway completely broken",Critical
+"All API requests failing",Critical
+"Major workflow completely blocked",High
+"Significant data integrity issue",High
+"Important feature inaccessible",High
+"Severe performance bottleneck",High
+"Critical business logic error",High
+"Minor feature not functioning",Medium
+"Cosmetic issue in user interface",Medium
+"Small performance impact",Medium
+"Edge case causing error",Medium
+"Non-critical validation missing",Medium
+"Comment in code needs update",Low
+"Variable naming could be improved",Low
+"Icon slightly misaligned",Low
+"Unnecessary dependency included",Low
+"Debug statement left in code",Low
+"System completely unusable",Critical
+"Widespread data corruption",Critical
+"Security breach in progress",Critical
+"Complete service unavailability",Critical
+"All users unable to access system",Critical
+"Major component failure",High
+"Significant functionality broken",High
+"Important data not being saved",High
+"Security vulnerability confirmed",High
+"Performance severely degraded",High
+"Minor UI glitch",Medium
+"Small functional issue",Medium
+"Acceptable performance issue",Medium
+"Non-urgent bug",Medium
+"Minor inconsistency",Medium
+"Trivial issue",Low
+"Enhancement request",Low
+"Suggestion for improvement",Low
+"Nice to have feature",Low
+"Aesthetic preference",Low
+"Cannot process any orders",Critical
+"All customer accounts locked",Critical
+"Complete backup failure",Critical
+"Critical security flaw",Critical
+"Total system failure",Critical
+"Important feature severely broken",High
+"Major data inconsistency",High
+"Significant user impact",High
+"Core functionality compromised",High
+"High priority security issue",High
+"Moderate functionality issue",Medium
+"Some users affected",Medium
+"Minor data issue",Medium
+"Limited impact bug",Medium
+"Acceptable workaround exists",Medium
+"Cosmetic issue only",Low
+"Very minor problem",Low
+"Barely noticeable issue",Low
+"Future consideration",Low
+"Optional enhancement",Low
+"Cannot recover from error state",Critical
+"All transactions failing",Critical
+"Critical path completely blocked",Critical
+"Production environment unstable",Critical
+"Catastrophic failure",Critical
+"Major business process broken",High
+"Important integration failing",High
+"Significant error rate",High
+"Key feature not operational",High
+"High impact on users",High
+"Medium priority fix needed",Medium
+"Some functionality limited",Medium
+"Minor inconvenience",Medium
+"Occasional issue",Medium
+"Low frequency problem",Medium
+"Very low priority",Low
+"Minimal impact",Low
+"Negligible issue",Low
+"Future enhancement",Low
+"Low priority request",Low
+"Complete loss of service",Critical
+"All features unavailable",Critical
+"Critical data at risk",Critical
+"Immediate action required",Critical
+"Highest severity issue",Critical
+"Urgent fix needed",High
+"Major problem affecting many",High
+"Important function broken",High
+"Serious issue",High
+"High urgency",High
+"Standard priority",Medium
+"Normal bug",Medium
+"Moderate issue",Medium
+"Medium importance",Medium
+"Can wait for fix",Medium
+"Low impact issue",Low
+"Minor problem",Low
+"Low severity",Low
+"Not urgent",Low
+"Lowest priority",Low
+"Cannot complete critical workflow",Critical
+"All reports failing to generate",Critical
+"Security incident detected",Critical
+"Complete functionality loss",Critical
+"Blocking all operations",Critical
+"Major subsystem failing",High
+"Important process interrupted",High
+"Significant business impact",High
+"Urgent attention needed",High
+"Breaking change detected",High
+"Moderate user impact",Medium
+"Partial functionality loss",Medium
+"Some operations affected",Medium
+"Medium level concern",Medium
+"Standard issue",Medium
+"Minor cosmetic problem",Low
+"Small UI issue",Low
+"Low level concern",Low
+"Trivial bug",Low
+"Enhancement idea",Low
+"Cannot authenticate any users",Critical
+"All services down",Critical
+"Critical component crashed",Critical
+"Emergency situation",Critical
+"Severe system failure",Critical
+"Important feature degraded",High
+"Major bug affecting workflow",High
+"High impact defect",High
+"Serious functionality issue",High
+"Significant error",High
+"Moderate defect",Medium
+"Medium impact bug",Medium
+"Standard severity",Medium
+"Typical issue",Medium
+"Regular priority",Medium
+"Low importance bug",Low
+"Minor defect",Low
+"Small issue",Low
+"Low concern",Low
+"Minimal priority",Low
+"Complete application freeze",Critical
+"All operations suspended",Critical
+"Critical vulnerability active",Critical
+"Maximum severity",Critical
+"Catastrophic bug",Critical
+"Major operational impact",High
+"Important feature failing",High
+"High severity defect",High
+"Urgent issue",High
+"Breaking functionality",High
+"Medium priority bug",Medium
+"Moderate importance",Medium
+"Standard fix",Medium
+"Medium severity issue",Medium
+"Normal priority",Medium
+"Low severity bug",Low
+"Minor issue only",Low
+"Small concern",Low
+"Low priority item",Low
+"Trivial matter",Low
+"Cannot access admin functions",Critical
+"All integrations broken",Critical
+"Critical error in production",Critical
+"System-wide failure",Critical
+"Complete downtime",Critical
+"Major component not responding",High
+"Important API broken",High
+"High priority problem",High
+"Significant malfunction",High
+"Serious defect",High
+"Moderate problem",Medium
+"Medium level bug",Medium
+"Standard issue type",Medium
+"Medium severity",Medium
+"Typical priority",Medium
+"Low impact defect",Low
+"Minor cosmetic issue",Low
+"Small problem",Low
+"Low priority bug",Low
+"Minimal concern",Low
+"Cannot load application",Critical
+"All users logged out",Critical
+"Critical business function down",Critical
+"Severe error",Critical
+"Maximum priority",Critical
+"Major feature broken",High
+"Important capability lost",High
+"High severity problem",High
+"Urgent defect",High
+"Significant issue",High
+"Medium severity defect",Medium
+"Moderate impact",Medium
+"Standard priority level",Medium
+"Medium concern",Medium
+"Normal bug",Medium
+"Low severity issue",Low
+"Minor cosmetic defect",Low
+"Small bug",Low
+"Low priority defect",Low
+"Minimal issue",Low
+"Cannot save any changes",Critical
+"All writes failing",Critical
+"Critical path blocked",Critical
+"Emergency fix required",Critical
+"Severe malfunction",Critical
+"Major functionality issue",High
+"Important process broken",High
+"High impact bug",High
+"Urgent problem",High
+"Serious issue detected",High
+"Moderate severity bug",Medium
+"Medium importance defect",Medium
+"Standard severity level",Medium
+"Medium priority issue",Medium
+"Typical bug",Medium
+"Low severity defect",Low
+"Minor issue found",Low
+"Small defect",Low
+"Low priority issue",Low
+"Trivial bug",Low
+"Cannot access critical feature",Critical
+"All connections dropped",Critical
+"Critical system error",Critical
+"Severe impact",Critical
+"Top priority issue",Critical
+"Major defect found",High
+"Important issue detected",High
+"High severity bug",High
+"Urgent fix required",High
+"Significant defect",High
+"Medium severity problem",Medium
+"Moderate bug",Medium
+"Standard bug type",Medium
+"Medium level issue",Medium
+"Normal severity",Medium
+"Low severity problem",Low
+"Minor bug found",Low
+"Small severity",Low
+"Low importance defect",Low
+"Minimal defect",Low
+"Cannot perform critical operations",Critical
+"All queries timing out",Critical
+"Critical defect in core",Critical
+"Maximum impact",Critical
+"Severe bug",Critical
+"Major problem identified",High
+"Important defect",High
+"High priority defect",High
+"Urgent severity",High
+"Significant bug",High
+"Medium impact issue",Medium
+"Moderate defect level",Medium
+"Standard defect",Medium
+"Medium bug type",Medium
+"Typical severity",Medium
+"Low impact bug",Low
+"Minor severity level",Low
+"Small issue found",Low
+"Low concern level",Low
+"Minimal bug",Low
+"Database queries extremely slow affecting all users",High
+"Button slightly mispositioned on form",Low
+"Complete authentication system failure",Critical
+"Search results missing pagination",Medium
+"Incorrect currency conversion in checkout",High
+"Tooltip appears in wrong location",Low
+"Server crashes under moderate load",High
+"Text color barely visible in dark mode",Medium
+"User data permanently deleted by bug",Critical
+"Dashboard charts not updating in real-time",Medium
+"Cross-site scripting vulnerability in comments",Critical
+"Icon slightly off-center in menu",Low
+"Major API endpoint returning 500 errors",High
+"Form labels have minor alignment issues",Low
+"Production deployment completely failing",Critical
+"Notification badge count off by one",Low
+"Cannot process refunds for any customer",Critical
+"Footer links open in same tab instead of new",Low
+"Memory consumption growing unbounded",High
+"Breadcrumb text truncated on mobile",Medium
+"Complete loss of historical data",Critical
+"Loading spinner animation stutters slightly",Low
+"User sessions terminating prematurely",High
+"Menu hover effect slightly delayed",Low
+"Critical security headers missing",Critical
+"Date picker calendar styling inconsistent",Low
+"File uploads corrupt large files",High
+"Button text has minor grammatical error",Low
+"Cannot deploy to production environment",Critical
+"Card shadow slightly too prominent",Low
+"Major performance regression after update",High
+"Spacing between paragraphs slightly uneven",Low
+"Complete service outage in multiple regions",Critical
+"Profile picture border radius inconsistent",Low
+"Important reports generating wrong totals",High
+"Icon color slightly different from design",Low
+"All background jobs stopped processing",Critical
+"Tab underline animation slightly jerky",Low
+"Customer billing calculations incorrect",High
+"Empty state illustration slightly pixelated",Low
+"Cannot access application monitoring",Critical
+"Hover tooltip appears milliseconds too slow",Low
+"Integration with payment gateway broken",High
+"Button disabled state color slightly off",Low
+"Complete database connection pool exhaustion",Critical
+"Text line height could be improved",Low
+"File download feature not working",High
+"Success message duration slightly too short",Low
+"Cannot authenticate with SSO provider",Critical
+"Card corner radius inconsistent across UI",Low
+"Webhook processing failing consistently",High
+"Pagination arrows not perfectly aligned",Low
+"All automated backups failing",Critical
+"Modal dialog animation could be smoother",Low
+"User registration flow completely broken",High
+"Link underline style varies slightly",Low
+"Complete loss of audit trail",Critical
+"Icon sizes slightly inconsistent",Low
+"Email delivery system not functioning",High
+"Button focus outline slightly thin",Low
+"Cannot restore from any backup",Critical
+"Dropdown arrow icon could be larger",Low
+"Critical business metrics incorrect",High
+"Form field borders slightly different widths",Low
+"All users receiving error 500",Critical
+"Badge text truncation on edge case",Low
+"OAuth integration completely broken",High
+"Checkbox styling varies slightly by browser",Low
+"Complete data export failure",Critical
+"Alert message icon slightly misaligned",Low
+"Search indexing not updating",High
+"Progress bar fill color slightly off-brand",Low
+"Cannot access admin dashboard",Critical
+"Input placeholder text slightly too light",Low
+"Real-time collaboration not syncing",High
+"Divider line thickness inconsistent",Low
+"All scheduled tasks stopped running",Critical
+"Card title font weight could be heavier",Low
+"User permissions not being enforced",High
+"Stepper component circles not perfectly round",Low
+"Complete message queue failure",Critical
+"Section heading margins slightly uneven",Low
+"Two-factor authentication bypass possible",Critical
+"List item bullets slightly misaligned",Low
+"File synchronization completely failing",High
+"Banner notification close button small",Low
+"Production logs showing no data",Critical
+"Table header background shade slightly off",Low
+"Cannot complete checkout process",Critical
+"Accordion icon rotation animation choppy",Low
+"Database migrations failing in production",High
+"Chip component padding asymmetric",Low
+"All API rate limits not enforcing",Critical
+"Code block syntax highlighting colors pale",Low
+"Elasticsearch cluster down",High
+"Tag component border slightly visible",Low
+"Cannot send password reset emails",Critical
+"Carousel dot indicators size varies",Low
+"WebSocket connections all dropping",High
+"Sidebar width transitions slightly abrupt",Low
+"Complete Redis cache failure",Critical
+"Input field height inconsistent by one pixel",Low
+"Scheduled reports not generating",High
+"Menu item padding asymmetrical",Low
+"Cannot write to object storage",Critical
+"Empty table state text color weak",Low
+"Message broker connection lost",High
+"Button group borders not quite aligned",Low
+"All cron jobs failing to execute",Critical
+"Popover arrow position slightly off",Low
+"Customer support chat not loading",High
+"Grid gap spacing could be more consistent",Low
+"Cannot access configuration management",Critical
+"Avatar image borders slightly elliptical",Low
+"Import process corrupting data",High
+"Tabs underline not perfectly centered",Low
+"Complete monitoring system failure",Critical
+"Select dropdown chevron size inconsistent",Low
+"Bulk operations timing out",High
+"Skeleton loader animation slightly jerky",Low
+"Cannot authenticate service accounts",Critical
+"Radio button circle not perfectly round",Low
+"Content delivery network not responding",High
+"Switch toggle animation slightly delayed",Low
+"All health checks failing",Critical
+"Label text weight varies slightly",Low
+"Geographic replication not working",High
+"Tree view expand icons misaligned",Low
+"Cannot access secrets management",Critical
+"Badge positioning off by one pixel",Low
+"Load balancer routing incorrectly",High
+"Timeline connector line width varies",Low
+"All alerts and monitoring silent",Critical
+"Breadcrumb separator icon size off",Low
+"Multi-region deployment failing",High
+"Drawer slide animation not smooth",Low
+"Complete infrastructure as code failure",Critical
+"Menu divider opacity inconsistent",Low
+"Auto-scaling not triggering",High
+"Spinner size varies by context",Low
+"Cannot connect to service mesh",Critical
+"Input helper text color slightly muted",Low
+"Canary deployment stuck",High
+"Card elevation shadows not uniform",Low
+"All container orchestration failing",Critical
+"Button loading state slightly unclear",Low
+"Feature flags not propagating",High
+"Navigation active state slightly subtle",Low
+"Cannot access secret rotation",Critical
+"Text field label animation timing off",Low
+"Blue-green deployment not switching",High
+"Tooltip arrow border visible",Low
+"Service discovery completely broken",Critical
+"Range slider thumb size inconsistent",Low
+"Traffic splitting not working correctly",High
+"Date time picker calendar grid misaligned",Low
+"All circuit breakers stuck open",Critical
